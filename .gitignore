@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+**/__pycache__/
+*.py[cod]
+.env
+
+# Local SQLite database & WAL files
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
